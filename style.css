@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: hsl(0, 0%, 95%);
+
+  font-family: 'Lexend Deca', sans-serif;
+
+  padding: 30px;
+}
+
+.container {
+  display: flex;
+
+  max-width: 920px;
+
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card {
+  padding: 48px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.card img {
+  width: 60px;
+}
+
+.card h2 {
+  color: hsl(0, 0%, 95%);
+  font-size: 42px;
+
+  font-family: 'Big Shoulders Display', cursive;
+}
+
+.card p {
+  color: hsla(0, 0%, 100%, 0.75);
+
+  line-height: 1.8;
+
+  font-size: 15px;
+
+  margin-bottom: 40px;
+}
+
+.sedan {
+  background: hsl(31, 77%, 52%);
+}
+
+.suv {
+  background: hsl(184, 100%, 22%);
+}
+
+.luxury {
+  background: hsl(179, 100%, 13%);
+}
+
+button {
+  width: 150px;
+
+  padding: 15px;
+
+  border-radius: 30px;
+  border: 2px solid white;
+
+  background: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* кольори кнопок */
+.sedan button {
+  color: hsl(31, 77%, 52%);
+}
+
+.suv button {
+  color: hsl(184, 100%, 22%);
+}
+
+.luxury button {
+  color: hsl(179, 100%, 13%);
+}
+
+/* active / hover */
+button:hover {
+  background: transparent;
+  color: white;
+}
+
+/* 📱 Mobile version */
+@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column;
+
+    max-width: 350px;
+  }
+
+  .card {
+    padding: 45px;
+  }
+
+  .card h2 {
+    font-size: 38px;
+  }
+
+}
+/* 📱 Mobile Design */
+@media (max-width: 768px) {
+
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    flex-direction: column;
+
+    max-width: 350px;
+  }
+
+  .card {
+    padding: 40px;
+  }
+
+  .card h2 {
+    font-size: 36px;
+  }
+
+  .card p {
+    font-size: 14px;
+
+    line-height: 1.7;
+  }
+
+  button {
+    width: 140px;
+
+    padding: 14px;
+  }
+
+  .card img {
+    width: 55px;
+  }
+
+}
